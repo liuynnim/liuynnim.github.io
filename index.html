@@ -187,14 +187,23 @@
             </div>
 
             <div class="hero-identity">
-              <div class="hero-avatar-wrap">
+              <button
+                type="button"
+                class="hero-avatar-wrap"
+                id="avatar-preview-trigger"
+                aria-label="Preview portrait photo"
+                title="Xem ảnh chân dung"
+              >
                 <img
                   src="avatar.jpg"
                   alt="Nguyễn Quang Minh"
                   class="hero-avatar"
                   id="hero-avatar"
                 />
-              </div>
+                <span class="avatar-zoom-hint" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg>
+                </span>
+              </button>
               <div class="hero-identity-text">
                 <p class="hero-greeting mono" id="hero-greeting"></p>
                 <h1 class="hero-name" id="hero-name">Nguyễn Quang Minh</h1>
@@ -422,6 +431,38 @@
           <kbd>ESC</kbd>
         </div>
         <div class="cmd-results" id="cmd-results"></div>
+      </div>
+    </div>
+
+    <!-- Avatar Lightbox Preview Modal -->
+    <div
+      class="lightbox-backdrop hidden"
+      id="avatar-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Portrait Preview"
+    >
+      <div class="lightbox-card">
+        <button
+          type="button"
+          class="lightbox-close"
+          id="avatar-close"
+          aria-label="Close preview"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+        </button>
+        <div class="lightbox-img-wrap">
+          <img
+            src="avatar.jpg"
+            alt="Nguyễn Quang Minh"
+            class="lightbox-img"
+            id="lightbox-avatar-img"
+          />
+        </div>
+        <div class="lightbox-caption">
+          <strong id="lightbox-name">Nguyễn Quang Minh</strong>
+          <span class="mono" id="lightbox-role">Fullstack Developer</span>
+        </div>
       </div>
     </div>
 

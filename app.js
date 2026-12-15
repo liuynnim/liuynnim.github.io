@@ -93,9 +93,23 @@
     $("#hero-name").textContent = state.lang === "vi" ? p.name : p.nameEn;
     $("#hero-role").textContent = p.role;
     const avatarEl = $("#hero-avatar");
+    const lightboxImg = $("#lightbox-avatar-img");
+    const displayName = state.lang === "vi" ? p.name : p.nameEn;
     if (avatarEl && p.avatar) {
       avatarEl.src = p.avatar;
-      avatarEl.alt = state.lang === "vi" ? p.name : p.nameEn;
+      avatarEl.alt = displayName;
+    }
+    if (lightboxImg && p.avatar) {
+      lightboxImg.src = p.avatar;
+      lightboxImg.alt = displayName;
+    }
+    const lbName = $("#lightbox-name");
+    const lbRole = $("#lightbox-role");
+    if (lbName) lbName.textContent = displayName;
+    if (lbRole) lbRole.textContent = p.role;
+    const previewTrigger = $("#avatar-preview-trigger");
+    if (previewTrigger) {
+      previewTrigger.title = state.lang === "vi" ? "Phóng to ảnh chân dung" : "Preview portrait photo";
     }
     $("#copy-email-label").textContent = t.hero.copyEmail;
     $("#github-label").textContent = t.hero.viewGithub;
@@ -640,6 +654,21 @@
       }
     });
 
+    // Avatar lightbox preview
+    const openAvatarPreview = () => $("#avatar-backdrop").classList.remove("hidden");
+    const closeAvatarPreview = () => $("#avatar-backdrop").classList.add("hidden");
+
+    const avatarTrigger = $("#avatar-preview-trigger");
+    if (avatarTrigger) avatarTrigger.addEventListener("click", openAvatarPreview);
+    const avatarClose = $("#avatar-close");
+    if (avatarClose) avatarClose.addEventListener("click", closeAvatarPreview);
+    const avatarBackdrop = $("#avatar-backdrop");
+    if (avatarBackdrop) {
+      avatarBackdrop.addEventListener("click", (e) => {
+        if (e.target.id === "avatar-backdrop") closeAvatarPreview();
+      });
+    }
+
     // Command palette triggers & keyboard navigation
     $("#cmd-trigger").addEventListener("click", openCmd);
     $("#cmd-backdrop").addEventListener("click", (e) => {
@@ -656,6 +685,11 @@
         e.preventDefault();
         if ($("#cmd-backdrop").classList.contains("hidden")) openCmd();
         else closeCmd();
+        return;
+      }
+
+      if (e.key === "Escape" && !$("#avatar-backdrop").classList.contains("hidden")) {
+        closeAvatarPreview();
         return;
       }
 
