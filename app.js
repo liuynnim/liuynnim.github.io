@@ -185,7 +185,6 @@
       `;
     });
     $("#objective-text").textContent = t.objective;
-    $("#footer-note").textContent = t.ui.footerNote;
   }
 
   function renderSkills() {
@@ -282,7 +281,7 @@
                   <button type="button" class="wp-toggle-btn" data-toggle-work="${wp.id}">
                     ${isExpanded ? "▾ " + escapeHtml(t.ui.collapse) : "▸ " + escapeHtml(t.ui.expand)} (${wp.responsibilities.length})
                   </button>
-                  <div class="${isExpanded ? "" : "hidden"}">
+                  <div class="wp-details ${isExpanded ? "" : "hidden"}">
                     <div class="wp-list-title">${escapeHtml(t.ui.responsibilitiesLabel)}</div>
                     <ul class="bullet-list ${isExpanded ? "" : "collapsed-list"}">
                       ${wp.responsibilities.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}

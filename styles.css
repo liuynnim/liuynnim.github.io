@@ -1284,6 +1284,25 @@ kbd {
 }
 
 @media print {
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    --bg: #ffffff;
+    --bg-elevated: #f8fafc;
+    --bg-card: #ffffff;
+    --bg-card-solid: #ffffff;
+    --bg-hover: #f1f5f9;
+    --border: #d1d5db;
+    --border-strong: #9ca3af;
+    --text: #1f2937;
+    --text-strong: #000000;
+    --text-muted: #4b5563;
+    --accent: #047857;
+    --accent-soft: #ecfdf5;
+    --accent-2: #0369a1;
+    --accent-2-soft: #f0f9ff;
+  }
+
   * {
     box-shadow: none !important;
     text-shadow: none !important;
@@ -1388,6 +1407,11 @@ kbd {
     color: #111827 !important;
     border-color: #d1d5db !important;
     font-size: 8.5pt !important;
+  }
+
+  .wp-details,
+  .bullet-list.collapsed-list {
+    display: block !important;
   }
 
   .bullet-list.collapsed-list {
