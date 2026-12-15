@@ -1351,9 +1351,13 @@ kbd {
   }
 
   .hero {
-    padding: 0 0 1rem !important;
-    border-bottom: 2px solid #111827;
-    margin-bottom: 1rem;
+    padding: 0 0 0.65rem !important;
+    border-bottom: 1.5px solid #111827;
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-greeting {
+    display: none !important;
   }
 
   .hero-grid {
@@ -1361,9 +1365,18 @@ kbd {
   }
 
   .hero-name {
-    font-size: 22pt !important;
+    font-size: 20pt !important;
     color: #000000 !important;
-    margin-bottom: 0.2rem !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  .hero-role {
+    margin-bottom: 0.55rem !important;
+  }
+
+  .contact-grid {
+    gap: 0.25rem 0.9rem !important;
+    margin-bottom: 0 !important;
   }
 
   .stats-grid {
@@ -1371,23 +1384,32 @@ kbd {
   }
 
   .section {
-    padding: 0.65rem 0 !important;
+    padding: 0.45rem 0 !important;
   }
 
-  .section-title {
-    font-size: 13pt !important;
-    color: #000000 !important;
-    border-bottom: 1px solid #d1d5db;
-    padding-bottom: 0.2rem;
+  .section-head {
+    margin-bottom: 0.55rem !important;
   }
 
+  .section-tag,
   .section-subtitle,
   .objective-accent {
     display: none !important;
   }
 
+  .section-title {
+    font-size: 12pt !important;
+    color: #000000 !important;
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 0.15rem;
+  }
+
   .section-head,
-  .company-head {
+  .company-head,
+  .wp-header,
+  .wp-list-title,
+  .project-top,
+  .project-title {
     break-after: avoid;
     page-break-after: avoid;
   }
@@ -1401,38 +1423,95 @@ kbd {
     background: #ffffff !important;
     border: 1px solid #e5e7eb !important;
     color: #111827 !important;
-    padding: 0.7rem !important;
+    padding: 0.55rem 0.7rem !important;
   }
 
-  .card,
+  .objective-text {
+    font-size: 9.5pt !important;
+    line-height: 1.48 !important;
+  }
+
+  .edu-grid {
+    display: flex !important;
+    gap: 0.6rem !important;
+  }
+
+  .edu-grid > .card:first-child {
+    flex: 1.35;
+  }
+
+  .edu-grid > .card:last-child {
+    flex: 0.65;
+  }
+
+  .edu-grid .card,
   .skill-group,
-  .work-project,
-  .project-card,
-  .ph-item {
+  .ph-item,
+  .bullet-list li {
     break-inside: avoid;
     page-break-inside: avoid;
   }
 
-  .company-card {
+  .company-card,
+  .work-project,
+  .project-card {
     break-inside: auto;
     page-break-inside: auto;
   }
 
   .skills-grid {
-    grid-template-columns: repeat(2, 1fr) !important;
-    gap: 0.6rem !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 0.45rem !important;
+  }
+
+  .skill-group {
+    width: calc(50% - 0.25rem) !important;
+    padding: 0.45rem 0.6rem !important;
+  }
+
+  .skill-group-head {
+    margin-bottom: 0.4rem !important;
   }
 
   .projects-grid {
-    grid-template-columns: 1fr !important;
-    gap: 0.75rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.65rem !important;
+  }
+
+  .work-projects {
+    gap: 0.65rem !important;
+  }
+
+  .highlight-chips {
+    margin-bottom: 0.7rem !important;
+  }
+
+  .tech-tags {
+    gap: 0.28rem !important;
   }
 
   .tech-pill {
     background: #f3f4f6 !important;
     color: #111827 !important;
     border-color: #d1d5db !important;
-    font-size: 8.5pt !important;
+    font-size: 7.8pt !important;
+    padding: 0.12rem 0.4rem !important;
+  }
+
+  .bullet-list {
+    gap: 0.22rem !important;
+    margin-bottom: 0.55rem !important;
+  }
+
+  .bullet-list li,
+  .wp-desc,
+  .company-summary,
+  .project-desc,
+  .ph-item {
+    font-size: 9.2pt !important;
+    line-height: 1.42 !important;
   }
 
   .wp-details,

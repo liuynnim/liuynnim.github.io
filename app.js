@@ -410,10 +410,10 @@
 
     const base = [
       { label: `${t.nav.about} (01)`, tag: "section", run: () => scrollToSection("#about") },
-      { label: `${t.nav.skills} (02)`, tag: "section", run: () => scrollToSection("#skills") },
-      { label: `${t.nav.experience} (03)`, tag: "section", run: () => scrollToSection("#experience") },
-      { label: `${t.nav.projects} (04)`, tag: "section", run: () => scrollToSection("#projects") },
-      { label: `${t.nav.education} (05)`, tag: "section", run: () => scrollToSection("#education") },
+      { label: `${t.nav.education} (02)`, tag: "section", run: () => scrollToSection("#education") },
+      { label: `${t.nav.skills} (03)`, tag: "section", run: () => scrollToSection("#skills") },
+      { label: `${t.nav.experience} (04)`, tag: "section", run: () => scrollToSection("#experience") },
+      { label: `${t.nav.projects} (05)`, tag: "section", run: () => scrollToSection("#projects") },
       { label: t.hero.copyEmail + " (" + DATA.profile.email + ")", tag: "action", run: copyEmail },
       { label: t.hero.downloadPdf, tag: "action", run: () => window.print() },
       {
@@ -695,7 +695,7 @@
     );
     $$(".reveal").forEach((el) => revealObs.observe(el));
 
-    const sections = ["about", "skills", "experience", "projects", "education"];
+    const sections = ["about", "education", "skills", "experience", "projects"];
     const spyObs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {

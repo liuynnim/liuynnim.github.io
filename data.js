@@ -53,10 +53,10 @@ window.CV_DATA = {
     ],
     sections: {
       about: { tag: "01", title: "Mục tiêu nghề nghiệp", subtitle: "Tư duy kỹ thuật, kiến trúc hệ thống và định hướng phát triển" },
-      skills: { tag: "02", title: "Kỹ năng chuyên môn", subtitle: "Chọn nhóm kỹ năng hoặc nhấn vào công nghệ để lọc dự án liên quan" },
-      experience: { tag: "03", title: "Kinh nghiệm làm việc", subtitle: "Tham gia toàn bộ vòng đời phát triển phần mềm và đảm nhận vai trò key member" },
-      projects: { tag: "04", title: "Dự án nổi bật", subtitle: "Đồ án tốt nghiệp, dự án Fullstack kiến trúc sạch và công cụ cá nhân" },
-      education: { tag: "05", title: "Học vấn & Ngoại ngữ", subtitle: "Nền tảng đào tạo bài bản về Công nghệ phần mềm" },
+      education: { tag: "02", title: "Học vấn & Ngoại ngữ", subtitle: "Nền tảng đào tạo bài bản về Công nghệ phần mềm" },
+      skills: { tag: "03", title: "Kỹ năng chuyên môn", subtitle: "Chọn nhóm kỹ năng hoặc nhấn vào công nghệ để lọc dự án liên quan" },
+      experience: { tag: "04", title: "Kinh nghiệm làm việc", subtitle: "Tham gia toàn bộ vòng đời phát triển phần mềm và đảm nhận vai trò key member" },
+      projects: { tag: "05", title: "Dự án nổi bật", subtitle: "Đồ án tốt nghiệp, dự án Fullstack kiến trúc sạch và công cụ cá nhân" },
     },
     objective:
       "FullStack Developer với 1 năm kinh nghiệm xây dựng ứng dụng web bằng ReactJS và ASP.NET. Chủ động nghiên cứu kiến trúc và cơ chế hoạt động của các thư viện, framework nhằm nâng cao tư duy kỹ thuật và khả năng giải quyết vấn đề. Mục tiêu phát triển theo lộ trình Full Stack Developer, tích lũy kinh nghiệm về hệ thống và nghiệp vụ để hướng tới vai trò Solution Consultant trong tương lai.",
@@ -266,7 +266,6 @@ window.CV_DATA = {
       resetFilters: "Đặt lại bộ lọc",
       cmdPlaceholder: "Gõ lệnh hoặc tìm kiếm (vd: react, email, pdf, theme, en)...",
       cmdNoResults: "Không tìm thấy kết quả phù hợp.",
-      footerNote: "Được thiết kế & số hóa từ CV của Nguyễn Quang Minh.",
     },
   },
 
@@ -309,10 +308,10 @@ window.CV_DATA = {
     ],
     sections: {
       about: { tag: "01", title: "Career Objective", subtitle: "Engineering mindset, system architecture, and long-term trajectory" },
-      skills: { tag: "02", title: "Technical Skills", subtitle: "Filter by domain or click any technology pill to highlight related projects" },
-      experience: { tag: "03", title: "Work Experience", subtitle: "Full software development lifecycle involvement as a key member" },
-      projects: { tag: "04", title: "Featured Projects", subtitle: "Graduation thesis, Clean Architecture platforms, and frontend deep-dives" },
-      education: { tag: "05", title: "Education & Languages", subtitle: "Formal Software Engineering foundation and professional English" },
+      education: { tag: "02", title: "Education & Languages", subtitle: "Formal Software Engineering foundation and professional English" },
+      skills: { tag: "03", title: "Technical Skills", subtitle: "Filter by domain or click any technology pill to highlight related projects" },
+      experience: { tag: "04", title: "Work Experience", subtitle: "Full software development lifecycle involvement as a key member" },
+      projects: { tag: "05", title: "Featured Projects", subtitle: "Graduation thesis, Clean Architecture platforms, and frontend deep-dives" },
     },
     objective:
       "FullStack Developer with 1 year of experience building web applications using ReactJS and ASP.NET. Proactively studies the underlying architecture and internals of libraries and frameworks to sharpen engineering judgment and problem-solving skills. Aiming to grow along the Full Stack Developer track while accumulating deep system and domain expertise toward a future Solution Consultant role.",
