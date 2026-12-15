@@ -1280,7 +1280,13 @@ kbd {
    ========================================================================== */
 @page {
   size: A4;
-  margin: 0;
+  margin: 12mm 14mm;
+  @top-left { content: ""; }
+  @top-center { content: ""; }
+  @top-right { content: ""; }
+  @bottom-left { content: ""; }
+  @bottom-center { content: ""; }
+  @bottom-right { content: ""; }
 }
 
 @media print {
@@ -1310,12 +1316,13 @@ kbd {
     print-color-adjust: exact !important;
   }
 
+  html,
   body {
     background: #ffffff !important;
     color: #111827 !important;
     font-size: 10pt;
     line-height: 1.45;
-    padding: 14mm 15mm !important;
+    padding: 0 !important;
   }
 
   .container {
@@ -1379,6 +1386,12 @@ kbd {
     display: none !important;
   }
 
+  .section-head,
+  .company-head {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
   .card,
   .skill-group,
   .company-card,
@@ -1389,7 +1402,20 @@ kbd {
     border: 1px solid #e5e7eb !important;
     color: #111827 !important;
     padding: 0.7rem !important;
+  }
+
+  .card,
+  .skill-group,
+  .work-project,
+  .project-card,
+  .ph-item {
     break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .company-card {
+    break-inside: auto;
+    page-break-inside: auto;
   }
 
   .skills-grid {
@@ -1410,7 +1436,7 @@ kbd {
   }
 
   .wp-details,
-  .bullet-list.collapsed-list {
+  .wp-details.hidden {
     display: block !important;
   }
 

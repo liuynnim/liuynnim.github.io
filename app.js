@@ -530,6 +530,35 @@
     $("#print-btn").addEventListener("click", () => window.print());
     $("#hero-print-btn").addEventListener("click", () => window.print());
 
+    // Temporarily clear active filters during print so exported PDF always has full CV
+    let savedPrintFilters = null;
+    window.addEventListener("beforeprint", () => {
+      if (state.skillCategory !== "all" || state.projectCategory !== "all" || state.selectedTech) {
+        savedPrintFilters = {
+          skillCategory: state.skillCategory,
+          projectCategory: state.projectCategory,
+          selectedTech: state.selectedTech,
+        };
+        state.skillCategory = "all";
+        state.projectCategory = "all";
+        state.selectedTech = null;
+        renderSkills();
+        renderExperience();
+        renderProjects();
+      }
+    });
+    window.addEventListener("afterprint", () => {
+      if (savedPrintFilters) {
+        state.skillCategory = savedPrintFilters.skillCategory;
+        state.projectCategory = savedPrintFilters.projectCategory;
+        state.selectedTech = savedPrintFilters.selectedTech;
+        savedPrintFilters = null;
+        renderSkills();
+        renderExperience();
+        renderProjects();
+      }
+    });
+
     // Copy email
     $("#copy-email-btn").addEventListener("click", copyEmail);
 
