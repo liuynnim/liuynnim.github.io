@@ -6,6 +6,7 @@ window.CV_DATA = {
     name: "Nguyễn Quang Minh",
     nameEn: "Nguyen Quang Minh",
     initials: "QM",
+    avatar: "avatar.jpg",
     role: "Fullstack Developer",
     dob: "12/01/2003",
     phone: "0337242615",

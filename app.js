@@ -92,6 +92,11 @@
     $("#hero-greeting").textContent = t.hero.greeting;
     $("#hero-name").textContent = state.lang === "vi" ? p.name : p.nameEn;
     $("#hero-role").textContent = p.role;
+    const avatarEl = $("#hero-avatar");
+    if (avatarEl && p.avatar) {
+      avatarEl.src = p.avatar;
+      avatarEl.alt = state.lang === "vi" ? p.name : p.nameEn;
+    }
     $("#copy-email-label").textContent = t.hero.copyEmail;
     $("#github-label").textContent = t.hero.viewGithub;
     $("#hero-pdf-label").textContent = t.hero.downloadPdf;
